@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Expense Tracker</title>
+<meta name="claude:search" content="Expense tracker app for logging income and spending. Add or delete entries, filter by month, see balance and spending by category. Navy and frosted-panel mobile banking look, works on phone and desktop.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><div class="wrap">
+<header class="row"><h1>Expense Tracker</h1><div class="row"><input id="m" type="month" aria-label="Show month" style="color-scheme:dark"><button id="all">All months</button></div></header>
+<div class="totals"><div>Balance<b id="bal"></b></div><div>Income<b id="inc"></b></div><div>Spent<b id="exp"></b></div></div>
+</div></div>
+<main>
+<div class="side">
+<section class="panel"><h2>Add entry</h2>
+<form id="f">
+<input class="wide" id="t" placeholder="Title" aria-label="Title" required maxlength="40">
+<input id="a" type="number" min="0.01" step="0.01" placeholder="Amount" aria-label="Amount" required>
+<select id="k" aria-label="Type"><option value="out">Expense</option><option value="in">Income</option></select>
+<select id="c" aria-label="Category"><option>Food</option><option>Travel</option><option>Bills</option><option>Shopping</option><option>Salary</option><option>Other</option></select>
+<input id="d" type="date" aria-label="Date" required>
+<button class="gold wide">Add entry</button>
+</form></section>
+<section class="panel"><h2>Spending by category</h2><div id="cats"></div></section>
+</div>
+<section class="panel"><h2>Transactions</h2><ul id="list"></ul></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
